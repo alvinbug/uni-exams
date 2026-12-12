@@ -1,0 +1,4 @@
+seguridad/certs/*.key
+seguridad/.htpasswd
+logs/
+*.tmp
