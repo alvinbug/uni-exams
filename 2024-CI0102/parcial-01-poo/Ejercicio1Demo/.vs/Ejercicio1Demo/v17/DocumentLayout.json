@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\SEGUNDO-A\u00D1O\\UNIVO-03-2024\\POO\\Semana8\\PARCIAL1_POO\\Ejercicio1Demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CBCE2-DF8A-4CFF-804F-921939FD1703}|Ejercicio1\\Ejercicio1.csproj|c:\\users\\ezequ\\onedrive\\escritorio\\univo\\segundo-a\u00F1o\\univo-03-2024\\poo\\semana8\\parcial1_poo\\ejercicio1demo\\ejercicio1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CBCE2-DF8A-4CFF-804F-921939FD1703}|Ejercicio1\\Ejercicio1.csproj|solutionrelative:ejercicio1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CBCE2-DF8A-4CFF-804F-921939FD1703}|Ejercicio1\\Ejercicio1.csproj|c:\\users\\ezequ\\onedrive\\escritorio\\univo\\segundo-a\u00F1o\\univo-03-2024\\poo\\semana8\\parcial1_poo\\ejercicio1demo\\ejercicio1\\iarchivos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CBCE2-DF8A-4CFF-804F-921939FD1703}|Ejercicio1\\Ejercicio1.csproj|solutionrelative:ejercicio1\\iarchivos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CBCE2-DF8A-4CFF-804F-921939FD1703}|Ejercicio1\\Ejercicio1.csproj|c:\\users\\ezequ\\onedrive\\escritorio\\univo\\segundo-a\u00F1o\\univo-03-2024\\poo\\semana8\\parcial1_poo\\ejercicio1demo\\ejercicio1\\archivos\\powerpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CBCE2-DF8A-4CFF-804F-921939FD1703}|Ejercicio1\\Ejercicio1.csproj|solutionrelative:ejercicio1\\archivos\\powerpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CBCE2-DF8A-4CFF-804F-921939FD1703}|Ejercicio1\\Ejercicio1.csproj|c:\\users\\ezequ\\onedrive\\escritorio\\univo\\segundo-a\u00F1o\\univo-03-2024\\poo\\semana8\\parcial1_poo\\ejercicio1demo\\ejercicio1\\archivos\\excel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CBCE2-DF8A-4CFF-804F-921939FD1703}|Ejercicio1\\Ejercicio1.csproj|solutionrelative:ejercicio1\\archivos\\excel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CBCE2-DF8A-4CFF-804F-921939FD1703}|Ejercicio1\\Ejercicio1.csproj|c:\\users\\ezequ\\onedrive\\escritorio\\univo\\segundo-a\u00F1o\\univo-03-2024\\poo\\semana8\\parcial1_poo\\ejercicio1demo\\ejercicio1\\archivos\\pdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CBCE2-DF8A-4CFF-804F-921939FD1703}|Ejercicio1\\Ejercicio1.csproj|solutionrelative:ejercicio1\\archivos\\pdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CBCE2-DF8A-4CFF-804F-921939FD1703}|Ejercicio1\\Ejercicio1.csproj|c:\\users\\ezequ\\onedrive\\escritorio\\univo\\segundo-a\u00F1o\\univo-03-2024\\poo\\semana8\\parcial1_poo\\ejercicio1demo\\ejercicio1\\archivos\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CBCE2-DF8A-4CFF-804F-921939FD1703}|Ejercicio1\\Ejercicio1.csproj|solutionrelative:ejercicio1\\archivos\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 290,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PowerPoint.cs",
+              "DocumentMoniker": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\SEGUNDO-A\u00D1O\\UNIVO-03-2024\\POO\\Semana8\\PARCIAL1_POO\\Ejercicio1Demo\\Ejercicio1\\Archivos\\PowerPoint.cs",
+              "RelativeDocumentMoniker": "Ejercicio1\\Archivos\\PowerPoint.cs",
+              "ToolTip": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\SEGUNDO-A\u00D1O\\UNIVO-03-2024\\POO\\Semana8\\PARCIAL1_POO\\Ejercicio1Demo\\Ejercicio1\\Archivos\\PowerPoint.cs",
+              "RelativeToolTip": "Ejercicio1\\Archivos\\PowerPoint.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAQwCYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T23:47:19.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Excel.cs",
+              "DocumentMoniker": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\SEGUNDO-A\u00D1O\\UNIVO-03-2024\\POO\\Semana8\\PARCIAL1_POO\\Ejercicio1Demo\\Ejercicio1\\Archivos\\Excel.cs",
+              "RelativeDocumentMoniker": "Ejercicio1\\Archivos\\Excel.cs",
+              "ToolTip": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\SEGUNDO-A\u00D1O\\UNIVO-03-2024\\POO\\Semana8\\PARCIAL1_POO\\Ejercicio1Demo\\Ejercicio1\\Archivos\\Excel.cs",
+              "RelativeToolTip": "Ejercicio1\\Archivos\\Excel.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAQwCcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T23:47:07.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PDF.cs",
+              "DocumentMoniker": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\SEGUNDO-A\u00D1O\\UNIVO-03-2024\\POO\\Semana8\\PARCIAL1_POO\\Ejercicio1Demo\\Ejercicio1\\Archivos\\PDF.cs",
+              "RelativeDocumentMoniker": "Ejercicio1\\Archivos\\PDF.cs",
+              "ToolTip": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\SEGUNDO-A\u00D1O\\UNIVO-03-2024\\POO\\Semana8\\PARCIAL1_POO\\Ejercicio1Demo\\Ejercicio1\\Archivos\\PDF.cs",
+              "RelativeToolTip": "Ejercicio1\\Archivos\\PDF.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAxwCQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T23:46:40.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IArchivos.cs",
+              "DocumentMoniker": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\SEGUNDO-A\u00D1O\\UNIVO-03-2024\\POO\\Semana8\\PARCIAL1_POO\\Ejercicio1Demo\\Ejercicio1\\IArchivos.cs",
+              "RelativeDocumentMoniker": "Ejercicio1\\IArchivos.cs",
+              "ToolTip": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\SEGUNDO-A\u00D1O\\UNIVO-03-2024\\POO\\Semana8\\PARCIAL1_POO\\Ejercicio1Demo\\Ejercicio1\\IArchivos.cs",
+              "RelativeToolTip": "Ejercicio1\\IArchivos.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T23:41:47.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\SEGUNDO-A\u00D1O\\UNIVO-03-2024\\POO\\Semana8\\PARCIAL1_POO\\Ejercicio1Demo\\Ejercicio1\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio1\\Program.cs",
+              "ToolTip": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\SEGUNDO-A\u00D1O\\UNIVO-03-2024\\POO\\Semana8\\PARCIAL1_POO\\Ejercicio1Demo\\Ejercicio1\\Program.cs",
+              "RelativeToolTip": "Ejercicio1\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T23:39:41.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Word.cs",
+              "DocumentMoniker": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\SEGUNDO-A\u00D1O\\UNIVO-03-2024\\POO\\Semana8\\PARCIAL1_POO\\Ejercicio1Demo\\Ejercicio1\\Archivos\\Word.cs",
+              "RelativeDocumentMoniker": "Ejercicio1\\Archivos\\Word.cs",
+              "ToolTip": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\SEGUNDO-A\u00D1O\\UNIVO-03-2024\\POO\\Semana8\\PARCIAL1_POO\\Ejercicio1Demo\\Ejercicio1\\Archivos\\Word.cs",
+              "RelativeToolTip": "Ejercicio1\\Archivos\\Word.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAQwCcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T23:39:40.466Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 110,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
