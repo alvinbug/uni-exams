@@ -23,7 +23,7 @@ if ($_SESSION['usuario'] == "") {
         <h2>Registrar Nuevo Juego</h2>
 
         <form action="controles.php" method="POST">
-            <input type="hidden" name="bandera" value="3"> <!-- Opción 3 para registrar juego -->
+            <input type="hidden" name="bandera" value="3">
 
             <div class="mb-3">
                 <label for="titulo" class="form-label">Título del Juego</label>
